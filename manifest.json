@@ -1,0 +1,11 @@
+{
+  "name": "IRbaby ESP32",
+  "builds": [
+    {
+      "chipFamily": "ESP32",
+      "parts": [
+        { "path": "IRbaby_esp32_merged.bin", "offset": 0 }
+      ]
+    }
+  ]
+}
